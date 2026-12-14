@@ -32,7 +32,7 @@ jobs:
         run: npm run build --if-present || npx vite build
 
       - name: Run Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: lhci/lighthouserc.json
           runs: 1
